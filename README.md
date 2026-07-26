@@ -33,6 +33,9 @@ A retail company wants to better understand customer shopping behavior in order 
 
 ---
 
+## Download Data from Kaggle
+https://www.kaggle.com/datasets/ayeshasiddiqa123/customer-shopping-behavior-dataset/data
+
 ## 🧹 Data Preparation (Python)
 
 The following preprocessing steps were performed:
