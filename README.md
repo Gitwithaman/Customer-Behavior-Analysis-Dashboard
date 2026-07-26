@@ -123,7 +123,11 @@ Customer-Behavior-Analysis/
 
 ## 📷 Dashboard
 
-<img width="1920" height="1080" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/60aeb107-2aa4-4133-b227-e5e9b8aa3aa8" />
+
+<img width="1453" height="847" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/b638de78-8c1f-4c25-b256-6791e855d0fe" />
+
+
+
 
 
 
