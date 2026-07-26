@@ -114,8 +114,7 @@ Customer-Behavior-Analysis/
 - Exploratory Data Analysis
 - Feature Engineering
 - SQL Query Writing
-- PostgreSQL<img width="1920" height="1080" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/60aeb107-2aa4-4133-b227-e5e9b8aa3aa8" />
-
+- PostgreSQL
 - Data Visualization
 - Power BI Dashboard Development
 - Business Analysis
@@ -124,15 +123,14 @@ Customer-Behavior-Analysis/
 
 ## 📷 Dashboard
 
-_Add screenshots of your Power BI dashboard here._
+<img width="1920" height="1080" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/60aeb107-2aa4-4133-b227-e5e9b8aa3aa8" />
 
----
+
 
 ## 👤 Author
 
 **Aman khare**
 
-Aspiring Data Analyst<img width="1920" height="1080" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/489ea743-7a8d-4004-8f6b-36a52ceeef35" />
-
+Aspiring Data Analyst
 
 **Tech Stack:** Python | SQL | SQL Server | Power BI | Excel |
