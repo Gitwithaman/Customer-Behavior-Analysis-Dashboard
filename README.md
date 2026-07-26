@@ -4,7 +4,7 @@
 
 This project analyzes customer shopping behavior using transactional retail data to understand purchasing patterns, customer segments, product preferences, and subscription behavior.
 
-The project follows an end-to-end data analytics workflow, where the dataset is cleaned using Python, stored in PostgreSQL for SQL analysis, and visualized in Power BI through an interactive dashboard.
+The project follows an end-to-end data analytics workflow, where the dataset is cleaned using Python, stored in SQL Server for SQL analysis, and visualized in Power BI through an interactive dashboard.
 
 ---
 
@@ -27,7 +27,7 @@ A retail company wants to better understand customer shopping behavior in order 
 
 1. Loaded the customer shopping dataset into Python.
 2. Cleaned and prepared the data for analysis.
-3. Loaded the cleaned dataset into PostgreSQL.
+3. Loaded the cleaned dataset into SQL Server.
 4. Performed SQL analysis to answer business questions.
 5. Built an interactive Power BI dashboard to visualize insights.
 
@@ -101,7 +101,7 @@ Customer-Behavior-Analysis/
 ├── Customer Shopping Behavior.ipynb
 ├── SQL Query File.sql
 ├── Customer Behavior Dashboard.pbix
-├── Customer Shopping Behavior Analysis.pdf
+├── customer_shopping_behavior.csv
 ├── Business Problem Document.pdf
 ├── README.md
 ```
@@ -114,7 +114,7 @@ Customer-Behavior-Analysis/
 - Exploratory Data Analysis
 - Feature Engineering
 - SQL Query Writing
-- PostgreSQL
+- SQL Server
 - Data Visualization
 - Power BI Dashboard Development
 - Business Analysis
